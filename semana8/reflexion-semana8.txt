@@ -1,0 +1,7 @@
+La seguridad digital es esencial para proteger plataformas comunitarias que dependen de la confianza de sus usuarios.
+Si no se cuidan credenciales y permisos, se corre el riesgo de accesos indebidos y pérdida de información.
+El principio de mínimo privilegio ayuda a reducir vulnerabilidades al dar solo los accesos necesarios.
+Además, el uso de tecnologías abiertas como Linux y Git permite auditar y mejorar los sistemas colectivamente.
+Esto fortalece la soberanía tecnológica y la transparencia.
+La continuidad operativa depende de procesos seguros y trazables, apoyados en logs y bitácoras técnicas.
+En conclusión, la seguridad digital no es solo técnica, sino un compromiso comunitario que garantiza confianza y participación responsable.

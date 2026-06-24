@@ -1,0 +1,3 @@
+- El comando uname -a muestra información del kernel y del sistema operativo.
+- El comando whoami muestra el usuario actual en sesión.
+- Esto es útil para saber qué entorno se administra y con qué permisos se trabaja.
